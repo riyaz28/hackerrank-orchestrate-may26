@@ -1,0 +1,2 @@
+# No third-party runtime dependencies.
+# The agent runs on the Python standard library only.
